@@ -1,0 +1,256 @@
+[
+  {
+    "id": "L01",
+    "categoria": "Laboral",
+    "texto": "El trabajador solicita el pago de salarios adeudados correspondientes a los últimos tres meses."
+  },
+  {
+    "id": "L02",
+    "categoria": "Laboral",
+    "texto": "La empresa fue requerida para reconocer las prestaciones sociales pendientes del empleado."
+  },
+  {
+    "id": "L03",
+    "categoria": "Laboral",
+    "texto": "Se interpone demanda por despido sin justa causa y reclamación de indemnización."
+  },
+  {
+    "id": "L04",
+    "categoria": "Laboral",
+    "texto": "El empleador incumplió con la afiliación del trabajador al sistema de seguridad social."
+  },
+  {
+    "id": "L05",
+    "categoria": "Laboral",
+    "texto": "Se solicita el reconocimiento y pago de horas extras laboradas durante el periodo contractual."
+  },
+  {
+    "id": "L06",
+    "categoria": "Laboral",
+    "texto": "El contrato laboral terminó por mutuo acuerdo entre las partes."
+  },
+  {
+    "id": "L07",
+    "categoria": "Laboral",
+    "texto": "La trabajadora reclama protección especial por encontrarse en estado de embarazo."
+  },
+  {
+    "id": "L08",
+    "categoria": "Laboral",
+    "texto": "Se evidencia incumplimiento en el pago de aportes al sistema de pensiones."
+  },
+  {
+    "id": "L09",
+    "categoria": "Laboral",
+    "texto": "El empleado solicita el reintegro a su cargo por despido discriminatorio."
+  },
+  {
+    "id": "L10",
+    "categoria": "Laboral",
+    "texto": "La organización sindical presentó reclamación por vulneración del derecho de asociación."
+  },
+
+  {
+    "id": "F01",
+    "categoria": "Familia",
+    "texto": "Se solicita la custodia provisional del menor mientras se resuelve el proceso principal."
+  },
+  {
+    "id": "F02",
+    "categoria": "Familia",
+    "texto": "El demandante solicita la fijación de cuota alimentaria para sus hijos menores."
+  },
+  {
+    "id": "F03",
+    "categoria": "Familia",
+    "texto": "Se inicia trámite de divorcio por mutuo consentimiento entre los cónyuges."
+  },
+  {
+    "id": "F04",
+    "categoria": "Familia",
+    "texto": "La autoridad competente evalúa el régimen de visitas solicitado por el padre."
+  },
+  {
+    "id": "F05",
+    "categoria": "Familia",
+    "texto": "Se presenta solicitud de adopción conforme a los requisitos legales vigentes."
+  },
+  {
+    "id": "F06",
+    "categoria": "Familia",
+    "texto": "El menor manifiesta su voluntad dentro del proceso de custodia familiar."
+  },
+  {
+    "id": "F07",
+    "categoria": "Familia",
+    "texto": "Se reclama el incumplimiento reiterado del pago de alimentos."
+  },
+  {
+    "id": "F08",
+    "categoria": "Familia",
+    "texto": "La comisaría de familia adopta medidas de protección por violencia intrafamiliar."
+  },
+  {
+    "id": "F09",
+    "categoria": "Familia",
+    "texto": "Se tramita el reconocimiento voluntario de paternidad."
+  },
+  {
+    "id": "F10",
+    "categoria": "Familia",
+    "texto": "El juez resuelve la modificación del régimen de custodia compartida."
+  },
+
+  {
+    "id": "P01",
+    "categoria": "Penal",
+    "texto": "La Fiscalía formula imputación por el delito de hurto agravado."
+  },
+  {
+    "id": "P02",
+    "categoria": "Penal",
+    "texto": "El acusado fue vinculado a una investigación por fraude procesal."
+  },
+  {
+    "id": "P03",
+    "categoria": "Penal",
+    "texto": "Se adelanta audiencia de control de garantías dentro del proceso penal."
+  },
+  {
+    "id": "P04",
+    "categoria": "Penal",
+    "texto": "La víctima interpone denuncia por lesiones personales."
+  },
+  {
+    "id": "P05",
+    "categoria": "Penal",
+    "texto": "El juzgado analiza las pruebas presentadas por las partes."
+  },
+  {
+    "id": "P06",
+    "categoria": "Penal",
+    "texto": "Se ordena medida de aseguramiento preventiva contra el investigado."
+  },
+  {
+    "id": "P07",
+    "categoria": "Penal",
+    "texto": "El procesado acepta cargos durante la audiencia correspondiente."
+  },
+  {
+    "id": "P08",
+    "categoria": "Penal",
+    "texto": "La investigación se relaciona con un presunto delito de estafa."
+  },
+  {
+    "id": "P09",
+    "categoria": "Penal",
+    "texto": "Se presentan elementos materiales probatorios para sustentar la acusación."
+  },
+  {
+    "id": "P10",
+    "categoria": "Penal",
+    "texto": "El juez emite sentencia condenatoria por responsabilidad penal comprobada."
+  },
+
+  {
+    "id": "C01",
+    "categoria": "Civil",
+    "texto": "Se declara el incumplimiento del contrato de arrendamiento celebrado entre las partes."
+  },
+  {
+    "id": "C02",
+    "categoria": "Civil",
+    "texto": "El demandante solicita indemnización por daños y perjuicios ocasionados."
+  },
+  {
+    "id": "C03",
+    "categoria": "Civil",
+    "texto": "Se reclama el pago de una obligación derivada de contrato civil."
+  },
+  {
+    "id": "C04",
+    "categoria": "Civil",
+    "texto": "El proceso busca la restitución de un inmueble ocupado indebidamente."
+  },
+  {
+    "id": "C05",
+    "categoria": "Civil",
+    "texto": "Las partes suscribieron acuerdo de conciliación extrajudicial."
+  },
+  {
+    "id": "C06",
+    "categoria": "Civil",
+    "texto": "Se presenta demanda por incumplimiento contractual."
+  },
+  {
+    "id": "C07",
+    "categoria": "Civil",
+    "texto": "El juez ordena la ejecución de la obligación reconocida en el título ejecutivo."
+  },
+  {
+    "id": "C08",
+    "categoria": "Civil",
+    "texto": "Se discute la validez jurídica de un contrato de compraventa."
+  },
+  {
+    "id": "C09",
+    "categoria": "Civil",
+    "texto": "El propietario solicita la recuperación de la posesión del bien inmueble."
+  },
+  {
+    "id": "C10",
+    "categoria": "Civil",
+    "texto": "Se tramita proceso declarativo relacionado con responsabilidad civil."
+  },
+
+  {
+    "id": "CO01",
+    "categoria": "Constitucional",
+    "texto": "El accionante interpone acción de tutela por vulneración del derecho a la salud."
+  },
+  {
+    "id": "CO02",
+    "categoria": "Constitucional",
+    "texto": "La Corte analiza la protección del derecho fundamental a la educación."
+  },
+  {
+    "id": "CO03",
+    "categoria": "Constitucional",
+    "texto": "Se solicita amparo constitucional para garantizar el debido proceso."
+  },
+  {
+    "id": "CO04",
+    "categoria": "Constitucional",
+    "texto": "El ciudadano presenta acción de tutela por vulneración del derecho de petición."
+  },
+  {
+    "id": "CO05",
+    "categoria": "Constitucional",
+    "texto": "Se estudia posible afectación al derecho fundamental al mínimo vital."
+  },
+  {
+    "id": "CO06",
+    "categoria": "Constitucional",
+    "texto": "La entidad pública debe responder oportunamente la solicitud presentada."
+  },
+  {
+    "id": "CO07",
+    "categoria": "Constitucional",
+    "texto": "El juez constitucional ordena medidas para proteger derechos fundamentales."
+  },
+  {
+    "id": "CO08",
+    "categoria": "Constitucional",
+    "texto": "Se analiza la presunta vulneración del derecho a la igualdad."
+  },
+  {
+    "id": "CO09",
+    "categoria": "Constitucional",
+    "texto": "La acción busca garantizar el acceso efectivo a los servicios de salud."
+  },
+  {
+    "id": "CO10",
+    "categoria": "Constitucional",
+    "texto": "La autoridad debe adoptar medidas para evitar la vulneración de derechos constitucionales."
+  }
+]

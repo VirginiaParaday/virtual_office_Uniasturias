@@ -1,0 +1,94 @@
+# Actividad 1: Construcción y Preprocesamiento de un Corpus Jurídico
+
+## Introducción
+
+En esta actividad desarrollé un corpus jurídico simulado compuesto por 50 fragmentos de texto relacionados con diferentes áreas del derecho, incluyendo temas laborales, familiares, penales, civiles y constitucionales. El objetivo fue aplicar técnicas básicas de Procesamiento de Lenguaje Natural (NLP) para preparar la información antes de utilizarla en tareas de clasificación y análisis de textos jurídicos.
+
+---
+
+## Construcción del corpus jurídico
+
+Como primer paso, construí un corpus compuesto por 50 registros jurídicos simulados. Para ello redacté fragmentos inspirados en terminología utilizada habitualmente en documentos legales, sentencias, demandas, tutelas y actuaciones judiciales.
+
+El corpus fue organizado en las siguientes categorías:
+
+* Laboral (10 registros)
+* Familia (10 registros)
+* Penal (10 registros)
+* Civil (10 registros)
+* Constitucional (10 registros)
+
+Posteriormente almacené la información en un archivo CSV para facilitar su procesamiento mediante Python.
+
+---
+
+## Limpieza del texto
+
+Una vez construido el corpus, realicé una limpieza básica de los textos. Durante este proceso convertí todo el contenido a minúsculas, eliminé las tildes y removí caracteres especiales y signos de puntuación que no aportaban valor al análisis.
+
+Por ejemplo:
+
+Texto original:
+
+"El trabajador solicita el pago de salarios adeudados correspondientes a los últimos tres meses."
+
+Texto procesado:
+
+"el trabajador solicita el pago de salarios adeudados correspondientes a los ultimos tres meses"
+
+Esta etapa permitió normalizar la información y preparar los datos para las siguientes fases del procesamiento.
+
+---
+
+## Tokenización y eliminación de stopwords
+
+Posteriormente apliqué la tokenización, proceso mediante el cual cada texto fue dividido en palabras individuales o tokens.
+
+También eliminé palabras frecuentes del idioma español, conocidas como stopwords, tales como:
+
+* el
+* la
+* de
+* para
+* con
+* los
+
+Estas palabras suelen aparecer con mucha frecuencia y normalmente aportan poco valor para tareas de clasificación automática.
+
+Ejemplo:
+
+Antes:
+
+"el trabajador solicita el pago de salarios adeudados"
+
+Después:
+
+["trabajador", "solicita", "pago", "salarios", "adeudados"]
+
+---
+
+## Lematización
+
+La siguiente etapa consistió en aplicar lematización utilizando spaCy. Este proceso permite transformar las palabras a su forma base o lema.
+
+Por ejemplo:
+
+* trabajadores → trabajador
+* salarios → salario
+* solicitudes → solicitud
+
+Esto ayuda a reducir la variabilidad del lenguaje y mejora la calidad de los datos para futuras tareas de análisis.
+
+---
+
+## Almacenamiento del corpus procesado
+
+Finalmente, el corpus fue almacenado en formato CSV, generando una versión limpia y preparada para ser utilizada en procesos posteriores relacionados con clasificación automática de textos jurídicos y sistemas de apoyo basados en inteligencia artificial.
+
+---
+
+## Conclusiones
+
+Durante esta actividad pude aplicar conceptos fundamentales de Procesamiento de Lenguaje Natural estudiados en la unidad, tales como limpieza de texto, tokenización, eliminación de stopwords y lematización.
+
+Estas técnicas permiten transformar información no estructurada en datos más adecuados para su análisis, constituyendo una etapa fundamental para el desarrollo de sistemas inteligentes capaces de procesar documentación jurídica y apoyar la toma de decisiones.
